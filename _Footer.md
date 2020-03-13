@@ -1,1 +1,3 @@
 As of now, classic Windows series (3.1, 3.11, 95, 95 Plus!, 98 and ME), as well as pre-NT 4 OSes are unsupported by any version of Notepad++, and the compatibility of Notepad++ on OpenNT 4.5 and Windows NT 4/2000 is relatively crippled. DO NOT expect it to run efficiently, or to run at all, generally speaking. If it does, you're lucky, bud.
+
+Images: https://www.dropbox.com/sh/cq6jhfcqac8efxp/AAAnD9PWzEZe5fRfdsrTrHCia?dl=0
