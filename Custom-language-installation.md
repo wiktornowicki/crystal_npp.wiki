@@ -1,0 +1,1 @@
+The custom language installation process is pretty much the same as for themes, except for the required directory is "userDefineLangs". That's all that you have you know regarding the installation of custom languages (for now being F# and ModScript, also soon will be modern Visual Basic .NET, rather than VBScript/VBApplications).
